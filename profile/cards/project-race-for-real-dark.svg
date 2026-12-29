@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="198" viewBox="0 0 630 198" role="img" aria-label="Race-For-Real — A 3D browser racing game with onboard, rain, and circuit camera cuts.">
+  <title>Race-For-Real — A 3D browser racing game with onboard, rain, and circuit camera cuts.</title>
+  <style><![CDATA[
+@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:400;src:url(data:font/woff2;base64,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) format('woff2');}
+@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:700;src:url(data:font/woff2;base64,d09GMgABAAAAAAjYABAAAAAAEfQAAAh5AAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGiIbHhyHGgZgP1NUQVRMAIEUEQgKkAyMIAtEAAE2AiQDgQQEIAWERgcgDAcbrA5RlHLSqsm+SOA51McdrCJCGGWhqhU9s4lHm9Cs1H6hgavBE59X/6fqpvPSSRojZx61srAkuIT8ARz/bWtWe9dsymrAClAsbNI1aqm6Z9Vdc1ER34eETda7LbOfYMQkkniCxSGmMNh5hMcYhHAIyfq/rL9w/wPQw/7fsVb37xCR5J73SESIlEo6sWE+TP110ZBpNBONFsUToSY2c7sESTfv1Gq4/HnxrBDgAwBlCIdw+URUnBDgypZNbg2EInBiAf4XQICrkkFsBBnMvQ0ZjFC61qNNBZ2rxKjQhbxFffXWIfDZjR06cAMiF/jACCnAFRGTIFm6TNny+kPf9UFP615drHO0ldbRB/Xlvz7IuzzIWdkvXaSZPvCCW/qgDxy13VzTtBMpgOG4lG3KqYX9Er0mwvaIIYOrpOd7Qo6K+63YsFZ8OZ7ldgqOEdoxnO2JD8MzVFths76QHoQyFBZngLQK6rEpS0DalqC0T1FMAqlrVU7XdPFEnxSz+PzHIIdXAYbkG0DKpnZsWTf3SE1LHakCUVOfi3ESSAI46rvfyDdRHLEWjdnkjdB/LjZYd68x2J0rqQyRTz8s7iFNsNdKHakjn2pYVDcBXpYKuGrKqZLqE4/zAZ/hMiEL8RdzRTwj8YIwM5eKeyh+g0LYrakuukicXuJOr/WcI5KyXN5CzPZgHBctw+jkDcCskZpwb/VRjXt8WiqqKKW0rNIMDZbNWSCe6i2gnEC2E7DaSc8Tgn60E0DTfHZ5kppagCIsdC3mbXIF4DKBydM//wdwd5TSAfJ9/RjQVZ+BQOj5AfVOBlS4ynugCmHA72ZrYjFEMoshNPFtMPTIsuh50A3QHwAFBiQzBEamZoFsJzd8gTIaEGnTgaKmY2KB9B0iwOskjAu6D845bLttttrEf/EG662zKhHaE3JokMm3ch1AWegdMANIt4AcoYSImngFQ+kIQ8IZFR7EhFjl1nBHuJST4+Vmum4sMZoeTU2KWmGE41jD8XYs5lf57GjYyraoQuB7oQi+eP7+lxfy5j18CLMelMrxBtzGOEvcx8bu4Xhv66NHTGL0IUWcS5OAFjb2+DF9KManilpvwKyzXLHWZA8Ie1ci4FZ7qziDIGT2LRYcgMtuBtQVt9ToA8n0xxjmzj0BozdX64+tSWrVrfQ7wOhdJ+I2jYAGgqSHgMuo9PVgQu4UV21SKYF5xpWIergSpx6FNeskQaDJ2bEkyfT7mAl3/YXF9gRE8bEp7nxs3PoIi8HFQCowCPFavvhYlEbmbkXkccSmcZ1FEIilzYR86cPA5Y+DSUJFYq6Qr0cO/UA4a3UkNIabouiE9gjp7t3+i3YlSghxN75dP9ng6HmCh8hlArmsvYEkRAsW+PRyFi70FfczzQHov4odO3wW7kwQt2PuuEoS9DZgBDKR9RQ2dpog5p2E0RO4SqYruLQfmEyS4pgXyxIiWcClcCkhB70Mkhne4CV2KSrJ5BLrtVOnjl2rEMDPZfzVkyePOtVPY1gMl90PtFvhzv/VmmeXUMX5FJSUBMJnn8s03OxWXmmp/tEc9oxhhpw5R8M9yuYc42ogwblCn5LV6DaUUJCakXY2PmJTX72f2LfRXJuXTipSBJoBHZBDcSZ2SlNs5ESNxF/iS5rq87KbtWz4qTiN/qPTCvjlLG6TC2u10o5pSdE5CTH1Vf1OlX1kC4U6JV19rT5ZufISRhOXx43jT4l8Hh4lhERngYqT2cqz8jNbCpZ1DgMaG3Io1pCcuog9nb04NdkQO2RDDmgg3lmg5Ga0FloLExZGCooVjQfQUR+V1Z8em6MdcBX0i7yLwjIb09KGMn3fYSC0nOFvNtMObLPAaFpNXEIN9/Aec0J0GDNskxninAQKTkYrbyoPWUgFJRRKF05DVIAutbeJqVwqNaWLO5XTDcL9z/rVISf+Wn3c+g5z68KC+OZadkYR2x//RKjt+GWdvslSjpUjTU6Ssa1sGTRHdqtp1XJ+H1VySt8WPYHGVSenlHFloKqWSSs9FpoXLh9eft9834PDXmSGjfuFd284TqMCut0LOEU0T3dLwESnpzDPHRUgiCe6Gi2BAHArM0+iFgBcDB1BoBHxhzVz0VwKTkP6AXSAil/ulw+ezK0v597l8T+u3fxi/oEfd9Cdgz+gYg3rXfi76AVtpXfonfdpVvhN5NtISGRm487b9pIl8RagYqaMrTMCKplYIxOQAGbSA1jqolGF7n/yzVnHYl5Y58/v8ANhaAU6gcjRKF+Fdao1GTfnJ00UGiqihdH5YeRP19jfwR8cxD7wI+XMT5SGFHs96AfrJG2Msx0SC+0g2SAz0ia6EYnEDLb0DKhmvo58Ezn/0I8+c9+h39fXtb83EW+ioPpGwq0XjUPBIRCSoymOj+GXRSYnvrpe6W0l1Jbm6Y7OVglYEDcWeYjBOBSZfhkKuhIGtrxTvSabAUAzoGeT6B1FgF6swpemV7a4V/vVMeYLwPN7m9bm239259+f1dB0ufkH2BSA4MsaoJtA6sP6QIQZ+e1EQww1IIRMSIQMcQEu9A3uQyU0QxxEohlS/3Gk/35BoEYLpf6ZF/jvLyC7c/iDloT8WRBzalP/OQHP/gxAQL4lHMfZ+7czQ4FnLkPmMHA+gJHI9sFIRT0yMqpZa2QpbYRRSKZ2hraSSloR8OUa2ThSjWL43JcQxwVtGOm1MSiDtNFR68BjpNNJiqKmpIKUoyA8Fm3UDMapZGRglKANilIXnTYWEhSLcdSiDLqKysakAm/C3J9OLtDrG5CqNFQ82Vtv2Gr+FuvyGZn0sRwjZ1+9y8c00K4HVAv2mbZiybM0KB2mtLYuyFIxsih5F18nRUwtmqUcjxpILSzapV2ivue/q6QtdDfpeJNiGKHn/k8qEIVP5//NbgEAAAA=) format('woff2');}
+text{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,monospace;}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;}}
+
+    .bar{transform-origin:2px 99px;animation:barGrow 11s ease-in-out infinite;}
+    .pc{animation:pcCycle 11s ease-out infinite;}
+    .cs-0{animation:csPop 11s ease-out 0.08s infinite;}
+    .cs-1{animation:csPop 11s ease-out 0.16s infinite;}
+    .cs-2{animation:csPop 11s ease-out 0.24s infinite;}
+    @keyframes barGrow{
+      0%,62%{transform:scaleY(1);opacity:1;}
+      68%,73%{transform:scaleY(0.05);opacity:0;}
+      79%,100%{transform:scaleY(1);opacity:1;}
+    }
+    @keyframes pcCycle{
+      0%,62%{opacity:1;transform:translateY(0);}
+      68%,72%{opacity:0;transform:translateY(7px);}
+      78%,100%{opacity:1;transform:translateY(0);}
+    }
+    @keyframes csPop{
+      0%,62%{opacity:1;}
+      68%,73%{opacity:0;}
+      79%,100%{opacity:1;}
+    }
+  
+  ]]></style>
+  
+  <rect x="0.75" y="0.75" width="628.5" height="196.5" rx="14" fill="#140A0B" stroke="#2E1A1C" stroke-width="1.5"/>
+  
+    <rect class="bar" x="1.5" y="24" width="4" height="150" rx="2" fill="#FF4D2E"/>
+    <g class="pc">
+      <text x="34" y="42" fill="#FBF3EC" font-size="20" font-weight="700">Race-For-Real</text>
+      <rect class="cs-0" x="526" y="27" width="11" height="11" rx="2.5" fill="#56180F"/><rect class="cs-1" x="542" y="27" width="11" height="11" rx="2.5" fill="#9E2611"/><rect class="cs-2" x="558" y="27" width="11" height="11" rx="2.5" fill="#FF4D2E"/>
+      <text x="600" y="38" fill="#FF755C" font-size="16" font-weight="700" text-anchor="end">↗</text>
+
+      <text x="34" y="84" fill="#A98F8B" font-size="13.8" font-weight="400">
+        <tspan x="34" dy="0">A 3D browser racing game with onboard, rain, and</tspan><tspan x="34" dy="22">circuit camera cuts.</tspan>
+      </text>
+
+      <line x1="34" y1="134" x2="598" y2="134" stroke="#2E1A1C" stroke-width="0.9"/>
+
+      <circle cx="41" cy="162" r="5.5" fill="#FF5A3D"/>
+      <text x="55" y="166.5" fill="#FBF3EC" font-size="12.5" font-weight="700">TypeScript</text>
+      <g class="tg-0">
+        <rect x="372" y="150" width="72" height="24" rx="12" fill="#211112" stroke="#3B2224" stroke-width="1"/>
+        <text x="408" y="165.5" fill="#A98F8B" font-size="11.2" font-weight="400" text-anchor="middle">Next.js</text>
+      </g>
+<g class="tg-1">
+        <rect x="452" y="150" width="80" height="24" rx="12" fill="#211112" stroke="#3B2224" stroke-width="1"/>
+        <text x="492" y="165.5" fill="#A98F8B" font-size="11.2" font-weight="400" text-anchor="middle">Three.js</text>
+      </g>
+<g class="tg-2">
+        <rect x="540" y="150" width="58" height="24" rx="12" fill="#211112" stroke="#3B2224" stroke-width="1"/>
+        <text x="569" y="165.5" fill="#A98F8B" font-size="11.2" font-weight="400" text-anchor="middle">WebGL</text>
+      </g>
+    </g>
+  
+</svg>

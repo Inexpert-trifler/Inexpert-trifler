@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="198" viewBox="0 0 630 198" role="img" aria-label="running-IRL — A 3D Ridge Relay runner built for fast browser gameplay loops.">
+  <title>running-IRL — A 3D Ridge Relay runner built for fast browser gameplay loops.</title>
+  <style><![CDATA[
+@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:400;src:url(data:font/woff2;base64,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) format('woff2');}
+@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:700;src:url(data:font/woff2;base64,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) format('woff2');}
+text{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,monospace;}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;}}
+
+    .bar{transform-origin:2px 99px;animation:barGrow 12.2s ease-in-out infinite;}
+    .pc{animation:pcCycle 12.2s ease-out infinite;}
+    .cs-0{animation:csPop 12.2s ease-out 0.08s infinite;}
+    .cs-1{animation:csPop 12.2s ease-out 0.16s infinite;}
+    .cs-2{animation:csPop 12.2s ease-out 0.24s infinite;}
+    @keyframes barGrow{
+      0%,62%{transform:scaleY(1);opacity:1;}
+      68%,73%{transform:scaleY(0.05);opacity:0;}
+      79%,100%{transform:scaleY(1);opacity:1;}
+    }
+    @keyframes pcCycle{
+      0%,62%{opacity:1;transform:translateY(0);}
+      68%,72%{opacity:0;transform:translateY(7px);}
+      78%,100%{opacity:1;transform:translateY(0);}
+    }
+    @keyframes csPop{
+      0%,62%{opacity:1;}
+      68%,73%{opacity:0;}
+      79%,100%{opacity:1;}
+    }
+  
+  ]]></style>
+  
+  <rect x="0.75" y="0.75" width="628.5" height="196.5" rx="14" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="1.5"/>
+  
+    <rect class="bar" x="1.5" y="24" width="4" height="150" rx="2" fill="#FF4D2E"/>
+    <g class="pc">
+      <text x="34" y="42" fill="#1E0B0C" font-size="20" font-weight="700">running-IRL</text>
+      <rect class="cs-0" x="526" y="27" width="11" height="11" rx="2.5" fill="#FBD0C5"/><rect class="cs-1" x="542" y="27" width="11" height="11" rx="2.5" fill="#F78D76"/><rect class="cs-2" x="558" y="27" width="11" height="11" rx="2.5" fill="#FF4D2E"/>
+      <text x="600" y="38" fill="#C22A12" font-size="16" font-weight="700" text-anchor="end">↗</text>
+
+      <text x="34" y="84" fill="#7A5E5A" font-size="13.8" font-weight="400">
+        <tspan x="34" dy="0">A 3D Ridge Relay runner built for fast browser</tspan><tspan x="34" dy="22">gameplay loops.</tspan>
+      </text>
+
+      <line x1="34" y1="134" x2="598" y2="134" stroke="#EAD3CC" stroke-width="0.9"/>
+
+      <circle cx="41" cy="162" r="5.5" fill="#E59819"/>
+      <text x="55" y="166.5" fill="#1E0B0C" font-size="12.5" font-weight="700">JavaScript</text>
+      <g class="tg-0">
+        <rect x="373" y="150" width="72" height="24" rx="12" fill="#F4E5DC" stroke="#E5CBC2" stroke-width="1"/>
+        <text x="409" y="165.5" fill="#7A5E5A" font-size="11.2" font-weight="400" text-anchor="middle">3D Game</text>
+      </g>
+<g class="tg-1">
+        <rect x="453" y="150" width="65" height="24" rx="12" fill="#F4E5DC" stroke="#E5CBC2" stroke-width="1"/>
+        <text x="485.5" y="165.5" fill="#7A5E5A" font-size="11.2" font-weight="400" text-anchor="middle">Runner</text>
+      </g>
+<g class="tg-2">
+        <rect x="526" y="150" width="72" height="24" rx="12" fill="#F4E5DC" stroke="#E5CBC2" stroke-width="1"/>
+        <text x="562" y="165.5" fill="#7A5E5A" font-size="11.2" font-weight="400" text-anchor="middle">Browser</text>
+      </g>
+    </g>
+  
+</svg>

@@ -1,0 +1,160 @@
+{
+  "username": "Inexpert-trifler",
+  "headerName": "SARANSH",
+  "fullName": "Saransh Yadav",
+  "role": "Developer, builder & UI designer · Co-founder at FitSura",
+  "location": "Bengaluru, India",
+  "photo": "profile/photo.png",
+  "photoCrop": {
+    "left": 700,
+    "top": 35,
+    "size": 720
+  },
+  "accent": "#FF4D2E",
+  "colors": {
+    "light": {
+      "card": "#FBF3EC",
+      "cardAlt": "#F6EAE0",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "secondary": "#7A5E5A",
+      "accent": "#FF4D2E",
+      "accentText": "#C22A12",
+      "squares": ["#F1E2DD", "#FBD0C5", "#F78D76", "#FF4D2E", "#A8210B"],
+      "portrait": ["#FBD7CE", "#F7AE9E", "#F27961", "#FF4D2E", "#C92D14", "#8A1909", "#420B05"],
+      "languages": {
+        "TypeScript": "#FF4D2E",
+        "JavaScript": "#E59819",
+        "Python": "#466982",
+        "Go": "#2A8C82",
+        "HTML": "#B52E20",
+        "CSS": "#7D4F6E",
+        "Other": "#A68F88"
+      },
+      "chipBg": "#F4E5DC",
+      "chipBorder": "#E5CBC2"
+    },
+    "dark": {
+      "card": "#140A0B",
+      "cardAlt": "#1D0F10",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "secondary": "#A98F8B",
+      "accent": "#FF4D2E",
+      "accentText": "#FF755C",
+      "squares": ["#24100F", "#56180F", "#9E2611", "#FF4D2E", "#FF8C73"],
+      "portrait": ["#3B120C", "#661C10", "#9E2A14", "#D93A1D", "#FF4D2E", "#FF866D", "#FFC4B4"],
+      "languages": {
+        "TypeScript": "#FF5A3D",
+        "JavaScript": "#F5B041",
+        "Python": "#6E9DBB",
+        "Go": "#4AC2B5",
+        "HTML": "#E05A4F",
+        "CSS": "#B37FA3",
+        "Other": "#856E69"
+      },
+      "chipBg": "#211112",
+      "chipBorder": "#3B2224"
+    }
+  },
+  "about": [
+    {
+      "message": "feat: build 3D browser games — Race-For-Real, Real-fly-hit & running-IRL",
+      "date": "Dec 2026"
+    },
+    {
+      "message": "chore: explore AI workflows, WebGL polish & motion engineering",
+      "date": "Nov 2026"
+    },
+    {
+      "message": "feat: ship ResumeOS & SignalX-Hackathon · 2026 inter-college SIH winner",
+      "date": "2026"
+    },
+    {
+      "message": "init: start B.Tech CSE in Bengaluru & co-found FitSura",
+      "date": "2025"
+    }
+  ],
+  "stack": [
+    { "name": "React", "icon": "react" },
+    { "name": "Next.js", "icon": "nextdotjs" },
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "Three.js", "icon": "threedotjs" },
+    { "name": "Tailwind", "icon": "tailwindcss" },
+    { "name": "GSAP", "icon": "greensock" },
+    { "name": "Motion", "icon": "framer" },
+    { "name": "Figma", "icon": "figma" },
+    { "name": "Node.js", "icon": "nodedotjs" },
+    { "name": "Python", "icon": "python" },
+    { "name": "Go", "icon": "go" },
+    { "name": "Firebase", "icon": "firebase" },
+    { "name": "MongoDB", "icon": "mongodb" },
+    { "name": "Cloudflare", "icon": "cloudflare" },
+    { "name": "Vercel", "icon": "vercel" }
+  ],
+  "projects": [
+    {
+      "name": "Race-For-Real",
+      "slug": "race-for-real",
+      "url": "https://github.com/Inexpert-trifler/Race-For-Real",
+      "description": "A 3D browser racing game with onboard, rain, and circuit camera cuts.",
+      "language": "TypeScript",
+      "tags": ["Next.js", "Three.js", "WebGL"]
+    },
+    {
+      "name": "Real-fly-hit",
+      "slug": "real-fly-hit",
+      "url": "https://github.com/Inexpert-trifler/Real-fly-hit",
+      "description": "A 3D WebGL air-racing game featuring F-14 Tomcat runway acceleration.",
+      "language": "JavaScript",
+      "tags": ["3D Flight", "WebGL", "Vercel"]
+    },
+    {
+      "name": "running-IRL",
+      "slug": "running-irl",
+      "url": "https://github.com/Inexpert-trifler/running-IRL",
+      "description": "A 3D Ridge Relay runner built for fast browser gameplay loops.",
+      "language": "JavaScript",
+      "tags": ["3D Game", "Runner", "Browser"]
+    },
+    {
+      "name": "SignalX-Hackathon",
+      "slug": "signalx-hackathon",
+      "url": "https://github.com/Inexpert-trifler/SignalX-Hackathon",
+      "description": "A real-time AI startup intelligence platform built during a hackathon sprint.",
+      "language": "TypeScript",
+      "tags": ["Gemini AI", "Supabase", "Motion"]
+    }
+  ],
+  "links": [
+    {
+      "name": "Instagram",
+      "slug": "instagram",
+      "handle": "@saranshh.yadav",
+      "url": "https://www.instagram.com/saranshh.yadav/",
+      "icon": "instagram"
+    },
+    {
+      "name": "GitHub",
+      "slug": "github",
+      "handle": "@Inexpert-trifler",
+      "url": "https://github.com/Inexpert-trifler",
+      "icon": "github"
+    },
+    {
+      "name": "LinkedIn",
+      "slug": "linkedin",
+      "handle": "saransh-yadav",
+      "url": "https://www.linkedin.com/in/saransh-yadav-b72643336/",
+      "icon": "linkedin"
+    },
+    {
+      "name": "Email",
+      "slug": "email",
+      "handle": "saranshh.yadav@gmail.com",
+      "url": "mailto:saranshh.yadav@gmail.com",
+      "icon": "gmail"
+    }
+  ]
+}

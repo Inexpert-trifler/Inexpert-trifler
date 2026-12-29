@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Inexpert-trifler · GitHub Profile Cards Preview</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --ui-bg: #f6f8fa;
+      --ui-surface: #ffffff;
+      --ui-border: #d0d7de;
+      --ui-text: #1f2328;
+      --ui-muted: #59636e;
+      --accent: #ff4d2e;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      background: var(--ui-bg);
+      color: var(--ui-text);
+      padding: 24px 20px 64px;
+    }
+    .topbar {
+      max-width: 1840px;
+      margin: 0 auto 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 12px 18px;
+      background: var(--ui-surface);
+      border: 1px solid var(--ui-border);
+      border-radius: 10px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 14px;
+      font-weight: 600;
+    }
+    .brand-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 3px;
+      background: var(--accent);
+    }
+    .brand span {
+      color: var(--ui-muted);
+      font-weight: 400;
+    }
+    .controls {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    button {
+      border: 1px solid var(--ui-border);
+      background: var(--ui-bg);
+      color: var(--ui-text);
+      padding: 6px 12px;
+      border-radius: 6px;
+      font-size: 13px;
+      font-weight: 500;
+      cursor: pointer;
+    }
+    button.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+    }
+    .stage {
+      max-width: 1840px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+      justify-items: center;
+    }
+    .stage.both {
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 896px), 1fr));
+      align-items: start;
+    }
+    .gh-frame {
+      width: 100%;
+      max-width: 896px;
+      border-radius: 8px;
+      overflow: hidden;
+      border: 1px solid #d0d7de;
+      background: #ffffff;
+      color: #1f2328;
+    }
+    .gh-frame.dark {
+      border-color: #30363d;
+      background: #0d1117;
+      color: #e6edf3;
+    }
+    .gh-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 10px 16px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 12px;
+      border-bottom: 1px solid #d0d7de;
+      color: #59636e;
+    }
+    .gh-frame.dark .gh-head {
+      border-bottom-color: #30363d;
+      color: #8b949e;
+    }
+    .gh-body {
+      padding: 24px;
+    }
+    .gh-body p {
+      margin: 0 0 12px;
+      text-align: center;
+      line-height: 0;
+    }
+    .gh-body p:last-child {
+      margin-bottom: 0;
+    }
+    .gh-body img {
+      max-width: 100%;
+      height: auto;
+      vertical-align: top;
+      display: inline-block;
+    }
+    .gh-body a {
+      text-decoration: none;
+    }
+    .gh-body .row-gap {
+      display: inline-block;
+      width: 1.5%;
+    }
+    .hidden { display: none !important; }
+    .meta-note {
+      max-width: 896px;
+      margin: 18px auto 0;
+      text-align: center;
+      font-size: 12px;
+      color: var(--ui-muted);
+    }
+    body.ui-dark {
+      --ui-bg: #010409;
+      --ui-surface: #0d1117;
+      --ui-border: #30363d;
+      --ui-text: #e6edf3;
+      --ui-muted: #8b949e;
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <div class="brand">
+      <div class="brand-dot"></div>
+      <strong>Inexpert-trifler</strong>
+      <span>· GitHub README Preview (896px wide · 32 animated SVGs · light &amp; dark)</span>
+    </div>
+    <div class="controls">
+      <button data-mode="both" class="active">Side by Side</button>
+      <button data-mode="light">Light</button>
+      <button data-mode="dark">Dark</button>
+    </div>
+  </div>
+
+  <main class="stage both" id="stage"></main>
+  <p class="meta-note">
+    Every card is loaded via plain <code>&lt;img&gt;</code> tags just like GitHub (no JS inside SVGs, embedded JetBrains Mono subsets, looping 10–14s CSS keyframes, <code>prefers-reduced-motion</code> supported).
+  </p>
+
+  <script>
+    const stage = document.getElementById('stage');
+
+    function img(name, theme, alt, widthPct) {
+      return `<img src="/profile/cards/${name}-${theme}.svg" alt="${alt}" width="${widthPct}">`;
+    }
+
+    function buildReadme(theme) {
+      return `
+        <p>${img('header', theme, 'Saransh Yadav — Developer, builder & UI designer · Co-founder at FitSura, Bengaluru, India', '100%')}</p>
+        <p>${img('about', theme, 'About Saransh Yadav formatted as git log --graph', '100%')}</p>
+        <p>${img('stack', theme, 'Tech stack of Saransh Yadav', '100%')}</p>
+        <p>${img('stats', theme, 'GitHub statistics for @Inexpert-trifler', '49%')}<span class="row-gap"></span>${img('languages', theme, 'Most used languages for @Inexpert-trifler', '49%')}</p>
+        <p>${img('streak', theme, 'Contribution calendar and streaks for @Inexpert-trifler', '100%')}</p>
+        <p>${img('projects-header', theme, 'Selected repositories by @Inexpert-trifler', '100%')}</p>
+        <p><a href="https://github.com/Inexpert-trifler/Race-For-Real" target="_blank" rel="noreferrer">${img('project-race-for-real', theme, 'Race-For-Real', '49%')}</a><span class="row-gap"></span><a href="https://github.com/Inexpert-trifler/Real-fly-hit" target="_blank" rel="noreferrer">${img('project-real-fly-hit', theme, 'Real-fly-hit', '49%')}</a></p>
+        <p><a href="https://github.com/Inexpert-trifler/running-IRL" target="_blank" rel="noreferrer">${img('project-running-irl', theme, 'running-IRL', '49%')}</a><span class="row-gap"></span><a href="https://github.com/Inexpert-trifler/SignalX-Hackathon" target="_blank" rel="noreferrer">${img('project-signalx-hackathon', theme, 'SignalX-Hackathon', '49%')}</a></p>
+        <p><a href="https://www.instagram.com/saranshh.yadav/" target="_blank" rel="noreferrer">${img('link-instagram', theme, 'Instagram', '23%')}</a><span class="row-gap"></span><a href="https://github.com/Inexpert-trifler" target="_blank" rel="noreferrer">${img('link-github', theme, 'GitHub', '23%')}</a><span class="row-gap"></span><a href="https://www.linkedin.com/in/saransh-yadav-b72643336/" target="_blank" rel="noreferrer">${img('link-linkedin', theme, 'LinkedIn', '23%')}</a><span class="row-gap"></span><a href="mailto:saranshh.yadav@gmail.com">${img('link-email', theme, 'Email', '23%')}</a></p>
+        <p>${img('footer', theme, 'git push origin main — Everything up-to-date', '100%')}</p>
+      `;
+    }
+
+    function frame(theme) {
+      const label = theme === 'dark' ? 'Dark Mode' : 'Light Mode';
+      return `<section class="gh-frame ${theme}" data-theme-frame="${theme}">
+        <div class="gh-head">
+          <span>Inexpert-trifler / README.md</span>
+          <span>${label} · 896px</span>
+        </div>
+        <div class="gh-body">${buildReadme(theme)}</div>
+      </section>`;
+    }
+
+    stage.innerHTML = frame('light') + frame('dark');
+
+    function setMode(mode) {
+      document.querySelectorAll('button[data-mode]').forEach((b) => {
+        b.classList.toggle('active', b.dataset.mode === mode);
+      });
+      stage.classList.toggle('both', mode === 'both');
+      document.body.classList.toggle('ui-dark', mode === 'dark');
+      document.querySelectorAll('[data-theme-frame]').forEach((el) => {
+        const t = el.dataset.themeFrame;
+        el.classList.toggle('hidden', mode !== 'both' && mode !== t);
+      });
+    }
+
+    document.querySelectorAll('button[data-mode]').forEach((b) => {
+      b.addEventListener('click', () => setMode(b.dataset.mode));
+    });
+  </script>
+</body>
+</html>
